@@ -1,0 +1,45 @@
+PODS:
+  - Braintree/ApplePay (5.27.0):
+    - Braintree/Core
+  - Braintree/Card (5.27.0):
+    - Braintree/Core
+  - Braintree/Core (5.27.0)
+  - Braintree/PaymentFlow (5.27.0):
+    - Braintree/Core
+    - Braintree/PayPalDataCollector
+  - Braintree/PayPal (5.27.0):
+    - Braintree/Core
+    - Braintree/PayPalDataCollector
+  - Braintree/PayPalDataCollector (5.27.0)
+  - Braintree/ThreeDSecure (5.27.0):
+    - Braintree/Card
+    - Braintree/PaymentFlow
+  - Braintree/UnionPay (5.27.0):
+    - Braintree/Card
+  - Braintree/Venmo (5.27.0):
+    - Braintree/Core
+  - BraintreeDropIn (9.14.0):
+    - Braintree/ApplePay (~> 5.27)
+    - Braintree/Card (~> 5.27)
+    - Braintree/Core (~> 5.27)
+    - Braintree/PayPal (~> 5.27)
+    - Braintree/ThreeDSecure (~> 5.27)
+    - Braintree/UnionPay (~> 5.27)
+    - Braintree/Venmo (~> 5.27)
+
+DEPENDENCIES:
+  - Braintree/PayPal
+  - BraintreeDropIn
+
+SPEC REPOS:
+  trunk:
+    - Braintree
+    - BraintreeDropIn
+
+SPEC CHECKSUMS:
+  Braintree: 9e88d36e660d95a89f920cec2351392d647c3fe5
+  BraintreeDropIn: dda213a718343fe1eaff1d593547c2feecf0ce3c
+
+PODFILE CHECKSUM: 50da3c4bf351051a3971678d36d51e3bac8eca0c
+
+COCOAPODS: 1.16.2

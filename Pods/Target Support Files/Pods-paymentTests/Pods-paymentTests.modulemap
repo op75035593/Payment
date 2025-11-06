@@ -1,0 +1,6 @@
+framework module Pods_paymentTests {
+  umbrella header "Pods-paymentTests-umbrella.h"
+
+  export *
+  module * { export * }
+}
